@@ -1,0 +1,9 @@
+{
+  "upstream": "https://github.com/v2fly/domain-list-community",
+  "commit": "22575fe669734d58b6bd9da26801ebe1979ca619",
+  "revision": 2026121201,
+  "applications": 77,
+  "suffix": 1604,
+  "exact": 125,
+  "sha256": "0a90ab477890bad13363240ddb1cb4134e03f89e1374b5ae0bef4158ac83b864"
+}
